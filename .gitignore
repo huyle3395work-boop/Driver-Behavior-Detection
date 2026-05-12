@@ -1,0 +1,8 @@
+env_dms/
+venv/
+.idea/
+
+*.keras
+*.h5
+
+Data/
